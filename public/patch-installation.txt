@@ -1,4 +1,4 @@
-SAKURA NO UTA — MAO ENGLISH PATCH v1.1.10
+SAKURA NO UTA — MAO ENGLISH PATCH v1.1.11
 Dancing above the Cherry Forest
 
 Website and bilingual reader: https://mao-tls.github.io/sakura-no-uta/
@@ -111,8 +111,8 @@ unmodified game. If it also fails, check the original installation or
 Wine configuration. Restore your previous .502 backup if needed.
 
 CHECKSUM
-sakuranouta10th.pfs.502 (257,936,599 bytes)
-SHA-256: a97cce7d1b064e58595f2b47bcb7152fc17f64989a6f3cf90368ac34b4db042c
+sakuranouta10th.pfs.502 (257,944,488 bytes)
+SHA-256: 82cde2115c0abfa0ef58e37de25b17a1eb48113a22691a7c6b290a1e1b2060e2
 movie/ou9nq3hr2_mao.mp4 (182,260,111 bytes)
 SHA-256: 3fd39c19f7cf3d7f036589370abbb7f2e1dc7460d5cd91eb35a85bc35dc0189d
 Windows PowerShell: Get-FileHash .\sakuranouta10th.pfs.502 -Algorithm SHA256
@@ -152,3 +152,5 @@ v1.1.8 corrects 116 passages across 59 scripts. The corrections cover protagonis
 v1.1.9 corrects 521 passages across 35 scripts. Restores missing and shortened vocal reactions across the cast, including in Olympia. This local build has passed archive and reader checks. A fresh game-renderer check is pending.
 
 v1.1.10 corrects 3 passages across 3 scripts. Restores a missing sentence and two compressed details from the Japanese script. This local build has passed archive and reader checks. A fresh game-renderer check is pending.
+
+v1.1.11 corrects 253 passages across 41 scripts. Repairs language references and recurring wordplay, restores authored staging, follows MAO Hepburn, recovers voice controls from saved dialogue history, and preserves split dialogue during temporary redraws. This local build has passed archive and reader checks. All four dialogue fonts were tested under Wine.

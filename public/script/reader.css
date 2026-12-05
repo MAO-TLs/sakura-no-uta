@@ -47,3 +47,6 @@
   .reader-page .reader-shell { padding-block: 24px 48px; }
   .reader-page .hit-heading { padding: 12px; }
 }
+
+.reader-page .source-center { display: block; text-align: center; }
+.reader-page .source-right { display: block; text-align: right; }
