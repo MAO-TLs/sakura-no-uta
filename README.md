@@ -19,5 +19,5 @@ All four release ZIPs and checksum files are byte-identical to the original rele
 ## Credits
 
 Project Lead: MAO  
-Translator: GPT-6 Astra  
+Translator: GPT-6.2 Astra  
 Special Thanks: gambs

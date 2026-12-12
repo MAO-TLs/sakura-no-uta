@@ -124,9 +124,9 @@ system or Wine version, and a screenshot or passage link where possible.
 Keep story details out of the subject line; label plot details as spoilers.
 
 CREDITS
-Project lead: MAO
-Translator: GPT-6 Astra
-Special thanks: gambs
+Project Lead: MAO
+Translator: GPT-6.2 Astra
+Special Thanks: gambs
 Original work: MAKURA
 
 Unofficial, noncommercial fan translation. Original works and trademarks

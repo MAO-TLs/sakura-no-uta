@@ -4,6 +4,17 @@ import {readFileSync,existsSync} from 'node:fs';
 const root=new URL('../public/',import.meta.url);
 const read=p=>readFileSync(new URL(p,root),'utf8');
 
+test('the site and both public guides agree on the translation credits',()=>{
+  const credits=[['Project Lead','MAO'],['Translator','GPT-6.2 Astra'],['Special Thanks','gambs']];
+  const block=read('index.html').match(/<dl class="credits">([\s\S]*?)<\/dl>/)[1];
+  assert.deepEqual([...block.matchAll(/<dt>([^<]+)<\/dt><dd>([^<]+)<\/dd>/g)].map(m=>m.slice(1)),credits);
+  for(const guide of [read('patch-installation.txt'),read('../README.md')]){
+    const rows=guide.split(/\r?\n/).map(line=>line.trimEnd());
+    const start=rows.indexOf('Project Lead: MAO');
+    assert.deepEqual(rows.slice(start,start+3),credits.map(pair=>pair.join(': ')));
+  }
+});
+
 test('release and reader are self-contained under the unchanged public URL',()=>{
   for(const page of ['index.html','script/index.html']){
     const html=read(page);
