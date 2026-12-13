@@ -125,8 +125,7 @@ Keep story details out of the subject line; label plot details as spoilers.
 
 CREDITS
 Project Lead: MAO
-Translator: GPT-6.2 Astra
-Fidelity update: 6.3 Astra
+Translator: GPT-6.3 Astra
 Special Thanks: gambs
 Original work: MAKURA
 
