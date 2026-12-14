@@ -1,1 +1,30 @@
-{"version":"1.2.0","tag":"sakura-no-uta-v1.2.0","edition":"Re:Graphic 10th Anniversary edition Ver1.0.0","releaseUrl":"https://github.com/MAO-TLs/sakura-no-uta/releases/tag/sakura-no-uta-v1.2.0","downloadUrl":"https://github.com/MAO-TLs/sakura-no-uta/releases/download/sakura-no-uta-v1.2.0/Sakura_no_Uta_MAO_English_v1.2.0.zip","filename":"Sakura_no_Uta_MAO_English_v1.2.0.zip","size":427288162,"sha256":"a6b8fe350271b3f3bc36e9202d628751ce4f2cf7ac9cddf31ab45619ba58d659","patchSha256":"564fe41ce080b9c53fc769a9376d925ef0584df67b388961e243f279eb1cd68d","patchSize":257952285,"openingMovie":{"path":"movie/ou9nq3hr2_mao.mp4","sha256":"3fd39c19f7cf3d7f036589370abbb7f2e1dc7460d5cd91eb35a85bc35dc0189d","size":182260111,"englishSubtitleCues":17},"scripts":285,"passages":65164,"images":137,"interfaceStrings":221,"runtimeCheck":"Previous v1.1.11 testing only. The dialogue renderer, quick-save and reload, and recovered voice controls were tested under Wine. The optional macOS companion was tested through the full opening and return to the game. This text update has not been tested in game.","macOSOpeningCompanion":{"filename":"Sakura_no_Uta_MAO_macOS_Opening_v1.1.11.zip","size":14908,"sha256":"eb86159d02f5d130a0b802060d32e74d12108db351c952fbcbb554f10ed90fb2","downloadUrl":"https://github.com/MAO-TLs/sakura-no-uta/releases/download/sakura-no-uta-v1.1.11/Sakura_no_Uta_MAO_macOS_Opening_v1.1.11.zip"},"fidelityUpdate":"6.3 Astra"}
+{
+ "version": "1.2.1",
+ "tag": "sakura-no-uta-v1.2.1",
+ "edition": "Re:Graphic 10th Anniversary edition Ver1.0.0",
+ "releaseUrl": "https://github.com/MAO-TLs/sakura-no-uta/releases/tag/sakura-no-uta-v1.2.1",
+ "downloadUrl": "https://github.com/MAO-TLs/sakura-no-uta/releases/download/sakura-no-uta-v1.2.1/Sakura_no_Uta_MAO_English_v1.2.1.zip",
+ "filename": "Sakura_no_Uta_MAO_English_v1.2.1.zip",
+ "size": 443067926,
+ "sha256": "a68bb7630c8eb26d713cb3cb895b4d876224a5241bc7b974ad590d13f011989b",
+ "patchSha256": "601659cd4682f857c419aed687f78b49c79dc8107bc6724e8d75850c73dff4dd",
+ "patchSize": 260799436,
+ "openingMovie": {
+  "path": "movie/ou9nq3hr2_mao.mp4",
+  "sha256": "3fd39c19f7cf3d7f036589370abbb7f2e1dc7460d5cd91eb35a85bc35dc0189d",
+  "size": 182260111,
+  "englishSubtitleCues": 17
+ },
+ "scripts": 285,
+ "passages": 65164,
+ "images": 140,
+ "interfaceStrings": 221,
+ "runtimeCheck": "Targeted Wine checks covered dialogue pagination and backlog font settings. No full playthrough or native Windows test was performed. The existing macOS companion was previously tested through the full opening and return to the game.",
+ "macOSOpeningCompanion": {
+  "filename": "Sakura_no_Uta_MAO_macOS_Opening_v1.1.11.zip",
+  "size": 14908,
+  "sha256": "eb86159d02f5d130a0b802060d32e74d12108db351c952fbcbb554f10ed90fb2",
+  "downloadUrl": "https://github.com/MAO-TLs/sakura-no-uta/releases/download/sakura-no-uta-v1.1.11/Sakura_no_Uta_MAO_macOS_Opening_v1.1.11.zip"
+ },
+ "fidelityUpdate": "6.3 Astra"
+}

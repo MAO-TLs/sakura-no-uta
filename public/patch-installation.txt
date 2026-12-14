@@ -1,4 +1,4 @@
-SAKURA NO UTA — MAO ENGLISH PATCH v1.2.0
+SAKURA NO UTA — MAO ENGLISH PATCH v1.2.1
 Dancing above the Cherry Forest
 
 Website and bilingual reader: https://mao-tls.github.io/sakura-no-uta/
@@ -12,7 +12,7 @@ publisher's English edition. You need your own legally acquired game.
 
 WHAT IS INCLUDED
 The complete English script, localized text images and interface text:
-285 scripts, 65,164 lines, 137 images, and 221 interface strings.
+285 scripts, 65,164 lines, 140 images, and 221 interface strings.
 The ZIP contains the translation overlay, an English-subtitled opening
 movie, and these instructions. It does not include the complete game,
 its executable, dialogue voices, or a Wine runtime.
@@ -111,8 +111,8 @@ unmodified game. If it also fails, check the original installation or
 Wine configuration. Restore your previous .502 backup if needed.
 
 CHECKSUM
-sakuranouta10th.pfs.502 (257,952,285 bytes)
-SHA-256: 564fe41ce080b9c53fc769a9376d925ef0584df67b388961e243f279eb1cd68d
+sakuranouta10th.pfs.502 (260,799,436 bytes)
+SHA-256: 601659cd4682f857c419aed687f78b49c79dc8107bc6724e8d75850c73dff4dd
 movie/ou9nq3hr2_mao.mp4 (182,260,111 bytes)
 SHA-256: 3fd39c19f7cf3d7f036589370abbb7f2e1dc7460d5cd91eb35a85bc35dc0189d
 Windows PowerShell: Get-FileHash .\sakuranouta10th.pfs.502 -Algorithm SHA256
@@ -132,8 +132,7 @@ Original work: MAKURA
 Unofficial, noncommercial fan translation. Original works and trademarks
 belong to their respective owners.
 
-Sakura no Uta v1.2.0 · 6.3 Astra fidelity update
+Changes in v1.2.1
+This update revises 776 lines in the English patch and bilingual reader. It restores the original dialogue height, matches the backlog text to the dialogue box, and keeps long speaker labels clear of the replay button. Longer messages continue in the next box. It also corrects names, references, missing clauses and vocal reactions, translates the chapter captions, and updates twelve graphics.
 
-This update revises 418 lines across 94 scripts in the game and bilingual reader. It restores missing replies and vocal reactions, clarifies who is speaking or acting, and preserves uncertainty where the Japanese leaves room for doubt. Recurring dialogue and literary quotations now agree more closely across scenes and with Sakura no Toki.
-
-The engine, interface, artwork, and opening movie are unchanged from v1.1.11. The existing macOS opening companion remains compatible. No new playthrough was performed.
+Targeted Wine checks covered dialogue pagination and backlog font settings. No full playthrough or native Windows test was performed.
