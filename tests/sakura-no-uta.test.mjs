@@ -17,7 +17,7 @@ test('Sakura releases the complete verified corpus and patch instructions',()=>{
   assert.match(home,/Download English patch/);
   assert.match(home,/<h1 id="title">SAKURA<br \/>NO UTA<\/h1>\s*<p class="dek">/);
   assert.doesNotMatch(home,/japanese-title/);
-  assert.match(home,/Patch version v1\.2\.1/);
+  assert.match(home,/Patch version<\/span><strong>v1\.2\.1/);
   assert.match(home,/href="#install"/);
   assert.match(home,/id="install"/);
   assert.match(reader,/Script version v1\.2\.1/);
