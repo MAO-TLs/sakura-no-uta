@@ -1,4 +1,4 @@
-SAKURA NO UTA — MAO ENGLISH PATCH v1.2.1
+SAKURA NO UTA — MAO ENGLISH PATCH v1.2.2
 Dancing above the Cherry Forest
 
 Website and bilingual reader: https://mao-tls.github.io/sakura-no-uta/
@@ -112,7 +112,7 @@ Wine configuration. Restore your previous .502 backup if needed.
 
 CHECKSUM
 sakuranouta10th.pfs.502 (260,799,436 bytes)
-SHA-256: 601659cd4682f857c419aed687f78b49c79dc8107bc6724e8d75850c73dff4dd
+SHA-256: 18d327c2f3cc136fadba30c7f79062f50d529d21ba25c0f4c380e0dda4ac9f58
 movie/ou9nq3hr2_mao.mp4 (182,260,111 bytes)
 SHA-256: 3fd39c19f7cf3d7f036589370abbb7f2e1dc7460d5cd91eb35a85bc35dc0189d
 Windows PowerShell: Get-FileHash .\sakuranouta10th.pfs.502 -Algorithm SHA256
@@ -132,7 +132,5 @@ Original work: MAKURA
 Unofficial, noncommercial fan translation. Original works and trademarks
 belong to their respective owners.
 
-Changes in v1.2.1
-This update revises 776 lines in the English patch and bilingual reader. It restores the original dialogue height, matches the backlog text to the dialogue box, and keeps long speaker labels clear of the replay button. Longer messages continue in the next box. It also corrects names, references, missing clauses and vocal reactions, translates the chapter captions, and updates twelve graphics.
-
-Targeted Wine checks covered dialogue pagination and backlog font settings. No full playthrough or native Windows test was performed.
+Changes in v1.2.2
+Corrects 63 lowercase sentence starts across 55 lines in the game and bilingual reader. The wording and punctuation are unchanged.
