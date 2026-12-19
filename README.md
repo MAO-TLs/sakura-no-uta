@@ -20,4 +20,4 @@ All four release ZIPs and checksum files are byte-identical to the original rele
 
 Project Lead: MAO  
 Translator: GPT-6.3 Astra  
-Special Thanks: gambs
+Special Thanks: The People

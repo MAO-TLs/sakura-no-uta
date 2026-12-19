@@ -126,7 +126,7 @@ Keep story details out of the subject line; label plot details as spoilers.
 CREDITS
 Project Lead: MAO
 Translator: GPT-6.3 Astra
-Special Thanks: gambs
+Special Thanks: The People
 Original work: MAKURA
 
 Unofficial, noncommercial fan translation. Original works and trademarks
